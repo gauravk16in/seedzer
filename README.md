@@ -35,6 +35,25 @@ Launch the TUI:
 seedzer
 ```
 
+Snapshots:
+
+1. Chat Interface
+
+<img width="1355" height="678" alt="image" src="https://github.com/user-attachments/assets/c8d88133-1adb-4ab6-a94f-da904f4058f5" />
+
+2. Calendar
+
+<img width="1355" height="678" alt="image" src="https://github.com/user-attachments/assets/136af25c-593d-46a7-b7ae-de80a01e6706" />
+
+3. Seeds
+
+<img width="1355" height="678" alt="image" src="https://github.com/user-attachments/assets/6c20896a-9147-4b68-a002-0f97312d99ed" />
+
+
+
+
+
+
 Quick commands:
 
 ```bash
