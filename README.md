@@ -1,14 +1,12 @@
 # Seedzer CLI
 
-LOGO = """
   ███████╗███████╗███████╗██████╗ ███████╗███████╗██████╗
   ██╔════╝██╔════╝██╔════╝██╔══██╗╚══███╔╝██╔════╝██╔══██╗
   ███████╗█████╗  █████╗  ██║  ██║  ███╔╝ █████╗  ██████╔╝
   ╚════██║██╔══╝  ██╔══╝  ██║  ██║ ███╔╝  ██╔══╝  ██╔══██╗
   ███████║███████╗███████╗██████╔╝███████╗███████╗██║  ██║
   ╚══════╝╚══════╝╚══════╝╚═════╝ ╚══════╝╚══════╝╚═╝  ╚═╝
-"""
-NEON = ["#00ffff", "#00d4ff", "#5aa9ff", "#9d6bff", "#d63bff", "#ff00ff", "#ff4dd2"]
+
 
 An offline-first to-do app you talk to. Capture tasks in natural language, see your week at a glance, understand the ripple effects of delays, and let Seedzer suggest the best time for unsure ideas, doing all is very easy with Seedzer.
 
