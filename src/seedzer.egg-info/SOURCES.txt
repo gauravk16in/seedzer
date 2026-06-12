@@ -1,0 +1,16 @@
+README.md
+pyproject.toml
+src/seedzer/__init__.py
+src/seedzer/app.py
+src/seedzer/cli.py
+src/seedzer/db.py
+src/seedzer/engine.py
+src/seedzer/parser.py
+src/seedzer/schema.py
+src/seedzer.egg-info/PKG-INFO
+src/seedzer.egg-info/SOURCES.txt
+src/seedzer.egg-info/dependency_links.txt
+src/seedzer.egg-info/entry_points.txt
+src/seedzer.egg-info/requires.txt
+src/seedzer.egg-info/top_level.txt
+tests/test_core.py

@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "seedzer"
+version = "0.1.0"
+description = "Offline-first to-do CLI with chat input and Seedzer scheduling"
+requires-python = ">=3.11"
+dependencies = [
+    "textual>=0.50",
+    "dateparser>=1.2",
+    "pydantic>=2.5",
+    "mcp>=1.0.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.scripts]
+seedzer = "seedzer.cli:main"
+seedzer-mcp = "seedzer.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

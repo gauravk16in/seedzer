@@ -1,0 +1,2 @@
+[console_scripts]
+seedzer = seedzer.cli:main
